@@ -1,0 +1,27 @@
+Project Structure
+In the last module, you identified the tech stack that you will be using for the project. Now you will get the chance to implement some of those technologies. First we will set up the code repository. Next we will discuss testing and continuous integration/deployment. We wrap up this lesson by integrating with a database.
+
+Code Repository 
+One of the first decisions a developer is faced with is: Where should my code be hosted? One of the major benefits of hosting code on a online repository includes the ability to implement version control as well as ease of collaboration. Popular code repository services include 
+GitHub
+, 
+BitBucket
+, and 
+GitLab
+.  Once you have decided on where you are going to host your repository, you will need to determine your branching strategy. While 
+Gitflow
+ is fairly popular, we tend to favor 
+mainline
+ development, where developers work on top of a branch called main and integrate their code with the shared repository multiple times per da
+
+Continuous Integration/Deployment & Testing
+Continuous Integration
+ (CI) refers to automating the practice of frequently mergeing changes into the main branch of your codebase. Usually, for those changes to be merged, they have to undergo some sort of testing process. The testing process may consists of unit tests as well as integration tests. Hence to be able to continuously integrate new changes easily, an automatic mechanism should handle the testing process when new changes are introduced. Popular CI tools are 
+Travis CI
+ and 
+GitHub Actions
+. Generally CI tools outline a sequential set of steps that include building the project as well as running the appropriate tests. To tell the CI tool how the aforementioned process should be done, the developer creates a file that describes the process and adds it to the repository. Customarily, the file follows the YAML format. Continuous Deployment is the practise of ensuring that the latest changes to your product are reaching your production environment in a seamless fashion.
+
+In the next module we discuss how you can use GitHub actions for Continuous Integration and 
+Heroku Pipelines
+ for Continuous Deployment. 

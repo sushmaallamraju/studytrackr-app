@@ -1,0 +1,15 @@
+Case Study
+In this portion of the course, please review 
+this paper
+ (
+alternate link
+) on Agile development used in the real world. The case study titled "Agile Requirements Engineering and Software Planning for a Digital Health Platform to Engage the Effects of Isolation Caused by Social Distancing1" discusses the development of a mobile application called ADAPT-CAFÉ. This app is designed to mitigate the effects of social isolation due to social distancing measures, particularly among older citizens. The app uses the behavior change wheel (BCW) framework to guide the development of behavior change interventions. It also uses the behavior change techniques (BCT) taxonomy to provide a clear description of the specific techniques being used in the app.
+
+The anonymized data from the app will be used to understand people's movement within lockdown regions and the occurrence of symptoms within the user group. This data will be used to create dynamic stratified patient demand forecasts with both machine learning transferred parameters and an agent-based simulation of patient demographics. The data will also be used to develop a geographical model superimposed on a health system's capacity to serve care, which will be analyzed against current and future availability of care delivery resources.
+
+The software product development follows the agile framework defined by the UK Government Service Manual, as well as lean methodology and iterative design and development sprints. The approach relies on reuse and iterative improvements of the code and user experience elements, in particular via deploying open-source tools and codebase, conducting fast validation with real users, and maintaining consistent performance measurements against predefined key performance indicators, including adoption and retention metrics.
+
+The evaluation of the app's feasibility, acceptability, and usability will be conducted using several scales and theoretical models and frameworks. A feasibility study will be initiated and last 12 months; this will include a 1-month evaluation and intervention refinement, and an 11-month implementation and follow-up. The study is centered on the app and excludes the reporting engine; the basis for this is that successful uptake of the app is required for downstream data in the reporting engine to be useful.
+
+The technology development will follow a modular approach following the representational state transfer application program interface structure. Backend app databases will be hosted on the Amazon Web Services (AWS) infrastructure, complying with General Data Protection Regulation-compliant levels of data security and enabling big data processing. At the core of the system, implementation is an artificial intelligence (AI)-powered chatbot agent, deployed with an open-source framework such as Amazon Lex. The integrated machine learning modules will give users a personalized experience to improve the quality of question prediction and response.
+
